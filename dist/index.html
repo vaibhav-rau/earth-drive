@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Earth Drive 3D Photogrammetry</title>
+
+    <script src="https://cesium.com/downloads/cesiumjs/releases/1.115/Build/Cesium/Cesium.js"></script>
+    <link href="https://cesium.com/downloads/cesiumjs/releases/1.115/Build/Cesium/Widgets/widgets.css" rel="stylesheet">
+
+    <style>
+      html, body, #cesiumContainer {
+        width: 100%; height: 100%; margin: 0; padding: 0; overflow: hidden; background-color: #000;
+      }
+      #ui {
+        position: absolute; top: 20px; left: 20px; z-index: 100; background: rgba(20, 20, 25, 0.85);
+        padding: 15px; border-radius: 8px; border: 1px solid #333; box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+        display: flex; gap: 10px;
+      }
+      #cityInput { padding: 10px; font-size: 14px; background: #111; color: #fff; border: 1px solid #444; border-radius: 4px; width: 200px; }
+      #loadBtn { padding: 10px 15px; font-size: 14px; background: #00ffcc; color: #000; border: none; border-radius: 4px; cursor: pointer; font-weight: bold; transition: background 0.2s; }
+      #loadBtn:hover { background: #00cc99; }
+      #map { position: absolute; bottom: 20px; right: 20px; width: 250px; height: 250px; z-index: 1000; border: 2px solid white; border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.5); }
+      .leaflet-container { width: 100%; height: 100%; }
+    </style>
+    <script type="module" crossorigin src="/assets/index-BnLQRs9d.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-vh-t_kPv.css">
+  </head>
+  <body>
+
+    <div id="cesiumContainer"></div>
+
+    <div id="ui">
+      <input id="cityInput" value="San Francisco" placeholder="Enter city name..." />
+      <button id="loadBtn">Load Location</button>
+    </div>
+
+    <div id="map"></div>
+
+
+  </body>
+</html>
